@@ -1,0 +1,10 @@
+# Copy this file to local.properties (do NOT commit local.properties)
+# Android Studio automatically populates sdk.dir when opening the project.
+sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
+
+# AI & Data Platform Keys (optional — fallback local engines work out of the box)
+NVIDIA_API_KEY=nvapi-your-nvidia-nim-key
+OPENAI_API_KEY=sk-your-openai-key
+DATABRICKS_HOST=https://your-workspace.cloud.databricks.com
+DATABRICKS_TOKEN=dapi-your-databricks-token
+DATABRICKS_SPACE_ID=your-genie-space-id
