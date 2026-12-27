@@ -15,6 +15,8 @@
 1. **EduSuccess AI (15-Screen Academic & Analytics Suite):** Role-based journeys for **Students**, **Teachers**, **Counsellors**, and **Institution Admins** featuring adaptive lessons, multilingual voice tutoring (`EduVoice AI`), two-stage handwritten assignment OCR & math grading (`NVIDIA NIM Vision`), dropout risk scoring, and intervention workflows.
 2. **Campus Connect (Collision Engine & AI Advisor):** Explainable peer, mentor, and placement discovery powered by a **4-tier AI cascade** (**Databricks Genie Space API → OpenAI → NVIDIA NIM → Smart Local Search Engine**), match explanations, AI conversation starters, and real-time in-app messaging backed by **Supabase**.
 
+
+> **One app, two connected missions:** Personalize learning and assessment support while helping students find relevant peers, mentors, and placement insights.
 ---
 
 ## System Architecture Flowchart
